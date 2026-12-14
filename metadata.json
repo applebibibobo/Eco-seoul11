@@ -1,0 +1,6 @@
+{
+  "name": "Seoul 11 — Eco Restoration",
+  "description": "Pulihkan kota Seoul 11 yang terbakar dan tercemar dengan membersihkan sampah laut serta danau, menanam pohon, dan menyalurkan koin ke donasi lingkungan nyata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
